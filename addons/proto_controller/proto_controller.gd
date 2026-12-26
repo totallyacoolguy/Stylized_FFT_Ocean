@@ -55,6 +55,7 @@ var freeflying : bool = true
 
 func _ready() -> void:
 	check_input_mappings()
+	enable_freefly()
 	look_rotation.y = rotation.y
 	look_rotation.x = head.rotation.x
 
