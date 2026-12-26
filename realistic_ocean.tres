@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="OceanWaveProfile" format=3 uid="uid://d2khleilpqxbd"]
+
+[ext_resource type="Script" uid="uid://bgoqjnrj4opis" path="res://ocean_wave_profile.gd" id="1_h5y2d"]
+
+[resource]
+script = ExtResource("1_h5y2d")
+metadata/_custom_type_script = "uid://bgoqjnrj4opis"
