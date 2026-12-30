@@ -15,9 +15,9 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 [application]
 
 config/name="Stylized_FFT_Ocean"
-run/main_scene="res://Main.tscn"
+run/main_scene="uid://c6t8lrlbruiet"
 config/features=PackedStringArray("4.8", "Forward Plus")
-config/icon="res://icon.svg"
+config/icon="uid://bnqi53ejf1rep"
 
 [input]
 
