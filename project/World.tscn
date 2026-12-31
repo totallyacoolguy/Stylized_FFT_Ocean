@@ -39,3 +39,5 @@ input_left = "move_left"
 input_right = "move_right"
 input_forward = "move_up"
 input_back = "move_down"
+
+[node name="testing" type="testing" parent="." unique_id=616440435]
